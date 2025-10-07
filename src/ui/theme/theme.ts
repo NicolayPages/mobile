@@ -1,0 +1,29 @@
+export const baseTheme = {
+  fonts: {
+    medium: 'Inter-Medium',
+    regular: 'Inter-Regular',
+    semiBold: 'Inter-SemiBold',
+  },
+  fontSizes: {
+    extraSmall: 12,
+    small: 14,
+    medium: 16,
+    big: 18,
+    extraBig: 21,
+  },
+  lineHeights: {
+    small: 19.6,
+  },
+  bg: {
+    primary: '#060503',
+  },
+  colors: {
+    solid: '#ffffff',
+    secondary: '#AEAEAE',
+    gray: '#B3B3B3',
+    brands: '#FE5900',
+  },
+  paddings: {
+    layout: 16,
+  },
+};
