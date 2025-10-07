@@ -1,10 +1,9 @@
 import type { BottomTabBarProps } from '@react-navigation/bottom-tabs';
 import React, { FC } from 'react';
 import { Text, TouchableOpacity, View } from 'react-native';
+import { unVisibleTabs } from '../../constants/unVisibleTabs';
 import { RouteName } from '../../types/navigation/RootTabParamList';
 import { styles } from './styles';
-
-const VISIBLE_TABS = ['Home', 'Payments', 'History', 'Analytics', 'Chats'];
 
 export const CustomTabBar: FC<BottomTabBarProps> = ({ state, navigation }) => {
   return (
@@ -13,7 +12,7 @@ export const CustomTabBar: FC<BottomTabBarProps> = ({ state, navigation }) => {
         const isFocused = state.index === index;
         const routeName = route.name as RouteName;
 
-        if (!VISIBLE_TABS.includes(routeName)) {
+        if (unVisibleTabs.includes(routeName)) {
           return null;
         }
 
@@ -22,15 +21,7 @@ export const CustomTabBar: FC<BottomTabBarProps> = ({ state, navigation }) => {
             key={routeName}
             style={styles.tab}
             onPress={() => {
-              const event = navigation.emit({
-                type: 'tabPress',
-                target: route.key,
-                canPreventDefault: true,
-              });
-
-              if (!isFocused && !event.defaultPrevented) {
-                navigation.navigate(routeName);
-              }
+              navigation.navigate(routeName);
             }}
           >
             <Text
@@ -38,7 +29,6 @@ export const CustomTabBar: FC<BottomTabBarProps> = ({ state, navigation }) => {
             >
               {routeName}
             </Text>
-            {isFocused && <View style={styles.activeIndicator} />}
           </TouchableOpacity>
         );
       })}
