@@ -3,8 +3,8 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { NavigationContainer } from '@react-navigation/native';
 
-import { MainLayout } from './src/layouts/MainLayout';
-import { routes } from './src/constants/routes';
+import { MainLayout } from 'layouts/MainLayout';
+import { routes } from 'constants/routes';
 
 const RootStack = createStackNavigator();
 

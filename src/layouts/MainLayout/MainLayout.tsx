@@ -1,17 +1,17 @@
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { FC } from 'react';
 import { StatusBar, View } from 'react-native';
-import { CustomTabBar } from '../../components/CustomTabBar';
-import { AnalyticsStack } from '../../stacks/AnalyticsStack';
-import { ChatsStack } from '../../stacks/ChatsStack';
-import { HistoryStack } from '../../stacks/HistoryStack';
-import { HomeStack } from '../../stacks/HomeStack';
-import { PaymentsStack } from '../../stacks/PaymentsStack';
-import { Notifications } from '../../stacks/screens';
-import { RootTabParamList } from '../../types/navigation';
-import { baseTheme } from '../../ui/theme';
+import { CustomTabBar } from 'components/CustomTabBar';
+import { AnalyticsStack } from 'stacks/AnalyticsStack';
+import { ChatsStack } from 'stacks/ChatsStack';
+import { HistoryStack } from 'stacks/HistoryStack';
+import { HomeStack } from 'stacks/HomeStack';
+import { PaymentsStack } from 'stacks/PaymentsStack';
+import { Notifications } from 'stacks/screens';
+import { RootTabParamList } from 'types/navigation';
+import { baseTheme } from 'ui/theme';
 import { styles } from './styles';
-import { routes } from '../../constants/routes';
+import { routes } from 'constants/routes';
 
 const Tab = createBottomTabNavigator<RootTabParamList>();
 

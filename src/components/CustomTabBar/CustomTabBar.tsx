@@ -1,12 +1,12 @@
 import type { BottomTabBarProps } from '@react-navigation/bottom-tabs';
 import React, { FC } from 'react';
 import { Pressable, View } from 'react-native';
-import { unVisibleTabs } from '../../constants/unVisibleTabs';
-import { RouteName } from '../../types/navigation/RootTabParamList';
-import { StyledText } from '../../ui/components';
-import { baseTheme } from '../../ui/theme';
+import { unVisibleTabs } from 'constants/unVisibleTabs';
+import { RouteName } from 'types/navigation/RootTabParamList';
+import { StyledText } from 'ui/components';
+import { baseTheme } from 'ui/theme';
 import { styles } from './styles';
-import { menuIcons } from '../../constants/menuIcons';
+import { menuIcons } from 'constants/menuIcons';
 
 export const CustomTabBar: FC<BottomTabBarProps> = ({ state, navigation }) => {
   return (

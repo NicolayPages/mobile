@@ -1,8 +1,8 @@
 import { StackNavigationProp } from '@react-navigation/stack';
 import React, { FC } from 'react';
 import { View } from 'react-native';
-import { StyledText } from '../../../../ui/components';
-import { mixins } from '../../../../ui/theme/mixins';
+import { StyledText } from 'ui/components';
+import { mixins } from 'ui/theme/mixins';
 import { AnalyticsStackParamList } from '../../types';
 
 interface Props {

@@ -1,4 +1,4 @@
-import { cardType } from "../../constants/cardType";
+import { cardType } from 'constants/cardType';
 
 export interface ICard {
   id: number;

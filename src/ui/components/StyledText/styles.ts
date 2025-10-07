@@ -1,5 +1,5 @@
 import { StyleSheet } from 'react-native';
-import { baseTheme } from '../../theme';
+import { baseTheme } from 'ui/theme';
 
 export const styles = StyleSheet.create({
   common: {
@@ -35,7 +35,7 @@ export const styles = StyleSheet.create({
     fontSize: baseTheme.fontSizes.small,
   },
   label: {
-     fontSize: baseTheme.fontSizes.extraSmall,
-     fontFamily: baseTheme.fonts.regular,
-  }
+    fontSize: baseTheme.fontSizes.extraSmall,
+    fontFamily: baseTheme.fonts.regular,
+  },
 });

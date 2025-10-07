@@ -1,9 +1,9 @@
 import React from 'react';
 
 import { createStackNavigator } from '@react-navigation/stack';
-import { HomeStackParamList } from './types';
+import { HomeStackHeader } from 'components/HomeStackHeader';
 import { Main } from './screens/Main';
-import { HomeStackHeader } from '../../components/HomeStackHeader';
+import { HomeStackParamList } from './types';
 
 const Stack = createStackNavigator<HomeStackParamList>();
 
