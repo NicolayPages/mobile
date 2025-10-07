@@ -9,6 +9,7 @@ export const styles = StyleSheet.create({
   h1: {
     fontFamily: baseTheme.fonts.medium,
     fontSize: baseTheme.fontSizes.extraBig,
+    lineHeight: baseTheme.lineHeights.extraBig,
   },
   h2: {
     fontFamily: baseTheme.fonts.semiBold,
@@ -33,4 +34,8 @@ export const styles = StyleSheet.create({
     fontFamily: baseTheme.fonts.medium,
     fontSize: baseTheme.fontSizes.small,
   },
+  label: {
+     fontSize: baseTheme.fontSizes.extraSmall,
+     fontFamily: baseTheme.fonts.regular,
+  }
 });

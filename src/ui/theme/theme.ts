@@ -13,9 +13,11 @@ export const baseTheme = {
   },
   lineHeights: {
     small: 19.6,
+    extraBig: 20,
   },
   bg: {
     primary: '#060503',
+    container: '#0F0F0F',
   },
   colors: {
     solid: '#ffffff',
@@ -25,5 +27,8 @@ export const baseTheme = {
   },
   paddings: {
     layout: 16,
+  },
+  border: {
+    medium: 16,
   },
 };

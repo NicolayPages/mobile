@@ -5,4 +5,5 @@ export const textVariants = {
   h4: 'h4',
   text: 'text',
   link: 'link',
+  label: 'label',
 } as const;
