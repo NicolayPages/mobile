@@ -2,30 +2,36 @@
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { createStackNavigator } from '@react-navigation/stack';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
-import CustomTabBar from './src/components/CustomTabBar';
-import PaymentsScreen from './src/screens/PaymentsScreen';
-import HistoryScreen from './src/screens/HistoryScreen';
-import AnalyticsScreen from './src/screens/AnalyticsScreen';
-import ChatsScreen from './src/screens/ChatsScreen';
+
 import { NavigationContainer } from '@react-navigation/native';
-import NotificationsScreen from './src/screens/NotificationsScreen';
-import HomeStack from './src/screens/HomeStack';
+
+import { CustomTabBar } from './src/components/CustomTabBar';
+import { HomeStack } from './src/stacks/HomeStack';
+import { RootTabParamList } from './src/types/navigation';
+import { Notifications } from './src/stacks/screens';
+import { PaymentsStack } from './src/stacks/PaymentsStack';
+import { HistoryStack } from './src/stacks/HistoryStack';
+import { AnalyticsStack } from './src/stacks/AnalyticsStack';
+import { ChatsStack } from './src/stacks/ChatsStack';
 
 const RootStack = createStackNavigator();
 const Tab = createBottomTabNavigator<RootTabParamList>();
 
-type RootTabParamList = {
-  Home: undefined;
-  Payments: undefined;
-  History: undefined;
-  Analytics: undefined;
-  Chats: undefined;
-  Notifications: undefined;
-};
-
-export type HomeStackParamList = {
-  HomeMain: undefined;
-  HomeDetails: undefined;
+export const routes = {
+  main: {
+    id: '1',
+    name: 'MainLayout',
+    stacks: {
+      home: { id: '1.1', name: 'Home' },
+      payments: { id: '1.2', name: 'Payments' },
+      history: { id: '1.3', name: 'History' },
+      analytics: { id: '1.4', name: 'Analytics' },
+      chats: { id: '1.5', name: 'Chats' },
+    },
+    screens: {
+      Notifications: { id: '1.1.1', name: 'Notifications' },
+    },
+  },
 };
 
 function MainTabs() {
@@ -35,11 +41,11 @@ function MainTabs() {
       tabBar={props => <CustomTabBar {...props} />}
     >
       <Tab.Screen name="Home" component={HomeStack} />
-      <Tab.Screen name="Payments" component={PaymentsScreen} />
-      <Tab.Screen name="History" component={HistoryScreen} />
-      <Tab.Screen name="Analytics" component={AnalyticsScreen} />
-      <Tab.Screen name="Chats" component={ChatsScreen} />
-      <Tab.Screen name="Notifications" component={NotificationsScreen} />
+      <Tab.Screen name="Payments" component={PaymentsStack} />
+      <Tab.Screen name="History" component={HistoryStack} />
+      <Tab.Screen name="Analytics" component={AnalyticsStack} />
+      <Tab.Screen name="Chats" component={ChatsStack} />
+      <Tab.Screen name="Notifications" component={Notifications} />
     </Tab.Navigator>
   );
 }

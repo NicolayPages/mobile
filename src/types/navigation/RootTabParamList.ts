@@ -1,4 +1,4 @@
-export type RootStackParamList = {
+export type RootTabParamList = {
   Home: undefined;
   Payments: undefined;
   History: undefined;
@@ -7,4 +7,4 @@ export type RootStackParamList = {
   Notifications: undefined;
 };
 
-export type RouteName = keyof RootStackParamList;
+export type RouteName = keyof RootTabParamList;

@@ -1,11 +1,12 @@
-import React from 'react';
-import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
 import type { BottomTabBarProps } from '@react-navigation/bottom-tabs';
-import { RouteName } from '../types/navigation/RootStackParamList';
+import React, { FC } from 'react';
+import { Text, TouchableOpacity, View } from 'react-native';
+import { RouteName } from '../../types/navigation/RootTabParamList';
+import { styles } from './styles';
 
 const VISIBLE_TABS = ['Home', 'Payments', 'History', 'Analytics', 'Chats'];
 
-export default function CustomTabBar({ state, navigation }: BottomTabBarProps) {
+export const CustomTabBar: FC<BottomTabBarProps> = ({ state, navigation }) => {
   return (
     <View style={styles.container}>
       {state.routes.map((route, index) => {
@@ -43,32 +44,4 @@ export default function CustomTabBar({ state, navigation }: BottomTabBarProps) {
       })}
     </View>
   );
-}
-
-const styles = StyleSheet.create({
-  container: {
-    flexDirection: 'row',
-    backgroundColor: '#000',
-    height: 60,
-    borderTopWidth: 0,
-    justifyContent: 'space-around',
-    alignItems: 'center',
-  },
-  tab: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  label: {
-    fontSize: 12,
-    fontWeight: 'bold',
-  },
-  activeIndicator: {
-    position: 'absolute',
-    bottom: 0,
-    width: 30,
-    height: 3,
-    backgroundColor: '#FF6F00',
-    borderRadius: 2,
-  },
-});
+};
