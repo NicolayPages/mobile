@@ -1,17 +1,18 @@
 import { StackNavigationProp } from '@react-navigation/stack';
 import React, { FC } from 'react';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
+import { StyledText } from '../../../../ui/components';
+import { mixins } from '../../../../ui/theme/mixins';
 import { AnalyticsStackParamList } from '../../types';
-import { styles } from './styles';
 
 interface Props {
   navigation: StackNavigationProp<AnalyticsStackParamList, 'Main'>;
 }
 
-export const Main: FC<Props> = ({ navigation }) => {
+export const Main: FC<Props> = () => {
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>Analytics Main</Text>
+    <View style={[mixins.page, mixins.center]}>
+      <StyledText variant="h2">Analytics</StyledText>
     </View>
   );
 };

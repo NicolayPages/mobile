@@ -1,17 +1,18 @@
 import { StackNavigationProp } from '@react-navigation/stack';
 import React, { FC } from 'react';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
+import { StyledText } from '../../../../ui/components';
+import { mixins } from '../../../../ui/theme/mixins';
 import { PaymentsStackParamList } from '../../types';
-import { styles } from './styles';
 
 interface Props {
   navigation: StackNavigationProp<PaymentsStackParamList, 'Main'>;
 }
 
-export const Main: FC<Props> = ({ navigation }) => {
+export const Main: FC<Props> = () => {
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>Payments</Text>
+    <View style={[mixins.page, mixins.center]}>
+      <StyledText variant="h2">Payments</StyledText>
     </View>
   );
 };
