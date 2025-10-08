@@ -1,5 +1,5 @@
 import React, { FC } from 'react';
-import { Pressable, View } from 'react-native';
+import { View } from 'react-native';
 
 import { StackNavigationProp } from '@react-navigation/stack';
 
@@ -7,7 +7,7 @@ import { Card } from 'components/Card';
 
 import { ICard } from 'types/model';
 
-import { StyledText } from 'ui/components';
+import { Button, StyledText } from 'ui/components';
 import { Delivery, Gift, Support, Travel } from 'ui/icons';
 import { mixins } from 'ui/theme/mixins';
 
@@ -36,10 +36,10 @@ export const Main: FC<Props> = () => {
       <View style={styles.info}>
         {infoData.map(({ id, title, icon: Icon }) => {
           return (
-            <Pressable style={styles.infoItem} key={id}>
+            <Button style={styles.infoItem} key={id}>
               <Icon />
               <StyledText variant="link"> {title}</StyledText>
-            </Pressable>
+            </Button>
           );
         })}
       </View>

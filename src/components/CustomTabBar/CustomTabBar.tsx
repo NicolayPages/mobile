@@ -1,5 +1,5 @@
 import React, { FC } from 'react';
-import { Pressable, View } from 'react-native';
+import { View } from 'react-native';
 
 import type { BottomTabBarProps } from '@react-navigation/bottom-tabs';
 
@@ -8,7 +8,7 @@ import { unVisibleTabs } from 'constants/unVisibleTabs';
 
 import { RouteName } from 'types/navigation/RootTabParamList';
 
-import { StyledText } from 'ui/components';
+import { Button, StyledText } from 'ui/components';
 import { baseTheme } from 'ui/theme';
 
 import { styles } from './styles';
@@ -30,7 +30,7 @@ export const CustomTabBar: FC<BottomTabBarProps> = ({ state, navigation }) => {
         const Icon = menuIcons[routeName];
 
         return (
-          <Pressable
+          <Button
             key={routeName}
             style={styles.tab}
             onPress={() => {
@@ -41,7 +41,7 @@ export const CustomTabBar: FC<BottomTabBarProps> = ({ state, navigation }) => {
             <StyledText style={{ color }} variant="label">
               {routeName}
             </StyledText>
-          </Pressable>
+          </Button>
         );
       })}
     </View>
