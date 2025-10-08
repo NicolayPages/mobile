@@ -4,16 +4,17 @@ import { ScrollView, View } from 'react-native';
 import { StackNavigationProp } from '@react-navigation/stack';
 
 import { Header } from 'components/Header';
+import { Notification } from 'components/Notification';
 
+import { notificationTypes } from 'constants/notificationTypes';
+
+import { TNotificationType } from 'types/model';
 import { RootTabParamList } from 'types/navigation';
 
 import { StyledText, Tabs } from 'ui/components';
 
-import { Notification } from 'components/Notification';
-import { notificationTypes } from 'constants/notificationTypes';
-import { TNotificationType } from 'types/model';
-import { styles } from './styles';
 import { notificationsData, tabsData } from './data';
+import { styles } from './styles';
 
 interface Props {
   navigation: StackNavigationProp<RootTabParamList, 'Notifications'>;
@@ -33,7 +34,7 @@ export const Notifications: FC<Props> = () => {
       .map(group => ({
         ...group,
         notifications: group.notifications.filter(
-          item => isAll || item.type === tabId,
+          item => isAll || item.type === tabId
         ),
       }))
       .filter(group => !!group.notifications.length);

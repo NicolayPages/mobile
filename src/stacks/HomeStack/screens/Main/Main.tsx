@@ -5,6 +5,7 @@ import { StackNavigationProp } from '@react-navigation/stack';
 
 import { Card } from 'components/Card';
 import { Expense } from 'components/Expense';
+import { Transaction } from 'components/Transaction';
 
 import { Button, StyledText } from 'ui/components';
 import { Plus } from 'ui/icons';
@@ -14,7 +15,6 @@ import { mixins } from 'ui/theme/mixins';
 import { HomeStackParamList } from '../../types';
 import { cardsInfo, infoData, transactionsData } from './data';
 import { styles } from './styles';
-import { Transaction } from 'components/Transaction';
 
 interface Props {
   navigation: StackNavigationProp<HomeStackParamList, 'Main'>;

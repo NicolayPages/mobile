@@ -1,5 +1,7 @@
 import { notificationTypes } from 'constants/notificationTypes';
+
 import { INotificationData } from 'types/model';
+
 import { Shield, Transfer, Travel } from 'ui/icons';
 import { images } from 'ui/images';
 

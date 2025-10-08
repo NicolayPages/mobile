@@ -2,8 +2,11 @@ import { FC } from 'react';
 import { Image, View } from 'react-native';
 
 import { INotification } from 'types/model';
+
 import { Label, StyledText } from 'ui/components';
+
 import { formatNumber } from 'utils/formatNumber';
+
 import { styles } from './styles';
 
 interface Props {

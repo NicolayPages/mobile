@@ -3,10 +3,11 @@ import { Image, View } from 'react-native';
 
 import { ITransaction } from 'types/model';
 
+import { Label, StyledText } from 'ui/components';
+
 import { formatNumber } from 'utils/formatNumber';
 
 import { styles } from './styles';
-import { Label, StyledText } from 'ui/components';
 
 interface Props {
   data: ITransaction;
