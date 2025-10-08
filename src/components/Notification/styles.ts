@@ -15,6 +15,7 @@ export const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     overflow: 'hidden',
+    flexShrink: 0,
   },
   image: {
     width: '100%',
@@ -24,12 +25,12 @@ export const styles = StyleSheet.create({
     gap: baseTheme.gap.big,
     flexDirection: 'row',
     justifyContent: 'space-between',
+    flex: 1,
   },
   contentContainer: {
     gap: baseTheme.gap.extraMedium,
-    //borderWidth: 1,
-    //borderColor: 'red',
-    //flex: 1,
+    flex: 1,
+    minWidth: 0,
   },
   infoNew: {
     width: baseTheme.size.ultraSmall,
