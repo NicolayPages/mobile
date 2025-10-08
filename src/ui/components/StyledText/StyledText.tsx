@@ -9,6 +9,7 @@ interface Props {
   variant?: keyof typeof textVariants;
   style?: StyleProp<TextStyle>;
   children?: ReactNode;
+  numberOfLines?: number;
 }
 
 export const StyledText: FC<Props> = ({
