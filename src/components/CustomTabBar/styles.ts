@@ -13,6 +13,6 @@ export const styles = StyleSheet.create({
   },
   tab: {
     alignItems: 'center',
-    gap: baseTheme.gap.medium,
+    gap: baseTheme.gap.extraMediumPlus,
   },
 });

@@ -41,11 +41,6 @@ export const styles = StyleSheet.create({
     alignItems: 'center',
     gap: baseTheme.gap.extraMedium,
   },
-  label: {
-    width: baseTheme.size.mini,
-    height: baseTheme.size.mini,
-    borderRadius: baseTheme.border.small,
-  },
   infoText: {
     color: baseTheme.colors.gray,
   },

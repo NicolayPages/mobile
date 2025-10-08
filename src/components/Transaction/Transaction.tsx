@@ -5,8 +5,8 @@ import { ITransaction } from 'types/model';
 
 import { formatNumber } from 'utils/formatNumber';
 
-import { StyledText } from '../StyledText';
 import { styles } from './styles';
+import { Label, StyledText } from 'ui/components';
 
 interface Props {
   data: ITransaction;
@@ -23,7 +23,7 @@ export const Transaction: FC<Props> = ({ data }) => {
         <View style={styles.contentInfo}>
           <StyledText variant="link">{name}</StyledText>
           <View style={styles.flexContainer}>
-            <View style={[styles.label, { backgroundColor: labelColor }]} />
+            <Label color={labelColor} />
             <StyledText style={styles.infoText}>{description}</StyledText>
           </View>
         </View>
