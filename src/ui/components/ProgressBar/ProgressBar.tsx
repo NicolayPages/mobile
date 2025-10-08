@@ -2,6 +2,7 @@ import React, { FC } from 'react';
 import { View } from 'react-native';
 import { IProgressBarSegment } from 'types/model';
 import { styles } from './styles';
+import { baseTheme } from 'ui/theme';
 
 interface Props {
   segments?: IProgressBarSegment[];
@@ -12,9 +13,9 @@ interface Props {
 
 export const ProgressBar: FC<Props> = ({
   segments = [],
-  height = 8,
-  borderRadius = 3,
-  gap = 2,
+  height = baseTheme.size.extraSmall,
+  borderRadius = baseTheme.border.small,
+  gap = baseTheme.gap.extraSmall,
 }) => {
   if (!segments.length) {
     return <View style={[styles.bar, { height }]} />;

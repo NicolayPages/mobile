@@ -4,14 +4,14 @@ import { baseTheme } from 'ui/theme';
 
 export const styles = StyleSheet.create({
   wrapper: {
-    height: 57,
+    height: baseTheme.size.extraBig,
     width: '100%',
     backgroundColor: baseTheme.bg.primary,
-    paddingHorizontal: 16,
-    paddingVertical: 16.5,
+    paddingHorizontal: baseTheme.paddings.layout,
+    paddingVertical: baseTheme.paddings.layoutPlus,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    gap: 12,
+    gap: baseTheme.gap.big,
   },
 });

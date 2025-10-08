@@ -5,7 +5,7 @@ import { baseTheme } from 'ui/theme';
 export const styles = StyleSheet.create({
   wrapper: {
     width: '100%',
-    height: 40,
+    height: baseTheme.size.medium,
     backgroundColor: baseTheme.bg.primary,
     flexDirection: 'row',
     justifyContent: 'space-between',
@@ -15,16 +15,16 @@ export const styles = StyleSheet.create({
   profile: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 12,
+    gap: baseTheme.gap.big,
   },
   action: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
+    gap: baseTheme.gap.medium,
   },
   manContainer: {
-    width: 36,
-    height: 36,
+    width: baseTheme.size.extraMedium,
+    height: baseTheme.size.extraMedium,
     alignItems: 'center',
     justifyContent: 'center',
   },

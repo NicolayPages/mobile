@@ -7,21 +7,23 @@ import { Button, StyledText } from 'ui/components';
 import { Arrow, Message } from 'ui/icons';
 
 import { styles } from './styles';
+import { baseTheme } from 'ui/theme';
 
 interface Props {
   title?: string;
 }
+const { small } = baseTheme.size;
 
 export const Header: FC<Props> = ({ title = '' }) => {
   const { goBack } = useTypedNavigation();
 
   return (
     <View style={styles.wrapper}>
-      <Button width={24} height={24} onPress={goBack}>
+      <Button width={small} height={small} onPress={goBack}>
         <Arrow />
       </Button>
       <StyledText variant="h1">{title}</StyledText>
-      <Button width={24} height={24}>
+      <Button width={small} height={small}>
         <Message />
       </Button>
     </View>

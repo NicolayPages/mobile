@@ -5,10 +5,10 @@ export const styles = StyleSheet.create({
   wrapper: {
     width: '100%',
     backgroundColor: baseTheme.bg.container,
-    gap: 16,
+    gap: baseTheme.gap.ultraBig,
     borderRadius: baseTheme.border.medium,
-    maxHeight: 70,
-    padding: 16,
+    maxHeight: baseTheme.size.big,
+    padding: baseTheme.paddings.layout,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
@@ -16,34 +16,34 @@ export const styles = StyleSheet.create({
   content: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 12,
+    gap: baseTheme.gap.big,
   },
   contentImage: {
-    width: 36,
-    height: 36,
+    width: baseTheme.size.extraMedium,
+    height: baseTheme.size.extraMedium,
     overflow: 'hidden',
   },
   image: {
     width: '100%',
     height: '100%',
-    borderRadius: 12,
+    borderRadius: baseTheme.border.extraMedium,
   },
   contentInfo: {
-    gap: 2,
+    gap: baseTheme.gap.extraSmall,
   },
   info: {
-    gap: 2,
+    gap: baseTheme.gap.extraSmall,
     alignItems: 'flex-end',
   },
   flexContainer: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 6,
+    gap: baseTheme.gap.extraMedium,
   },
   label: {
-    width: 6,
-    height: 6,
-    borderRadius: 3,
+    width: baseTheme.size.mini,
+    height: baseTheme.size.mini,
+    borderRadius: baseTheme.border.small,
   },
   infoText: {
     color: baseTheme.colors.gray,

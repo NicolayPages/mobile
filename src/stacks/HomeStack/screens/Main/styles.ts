@@ -3,8 +3,8 @@ import { baseTheme } from 'ui/theme';
 
 export const styles = StyleSheet.create({
   wrapper: {
-    gap: 24,
-    paddingTop: 24,
+    gap: baseTheme.gap.giant,
+    paddingTop: baseTheme.paddings.big,
   },
   info: {
     flexDirection: 'row',
@@ -12,13 +12,13 @@ export const styles = StyleSheet.create({
   },
   infoItem: {
     alignItems: 'center',
-    paddingHorizontal: 11.5,
-    paddingVertical: 7.5,
-    gap: 8,
+    paddingHorizontal: baseTheme.paddings.small,
+    paddingVertical: baseTheme.paddings.mini,
+    gap: baseTheme.gap.medium,
   },
   cards: {
     flexDirection: 'row',
-    gap: 8,
+    gap: baseTheme.gap.medium,
     alignItems: 'center',
   },
   button: {
@@ -26,15 +26,15 @@ export const styles = StyleSheet.create({
     borderRadius: baseTheme.border.medium,
   },
   expenses: {
-    gap: 32,
+    gap: baseTheme.gap.extraGiant,
   },
   history: {
-    gap: 24,
+    gap: baseTheme.gap.giant,
   },
   historyItem: {
-    gap: 10,
+    gap: baseTheme.gap.extraBig,
   },
   list: {
-    gap: 4,
+    gap: baseTheme.gap.small,
   },
 });

@@ -9,9 +9,10 @@ import { Button, StyledText } from 'ui/components';
 import { ArrowAction, Man, QrCode } from 'ui/icons';
 
 import { styles } from './styles';
+import { baseTheme } from 'ui/theme';
 
 interface Props {}
-
+const { medium } = baseTheme.size;
 export const HomeStackHeader: FC<Props> = ({}) => {
   const { navigate } = useTypedNavigation();
 
@@ -29,7 +30,7 @@ export const HomeStackHeader: FC<Props> = ({}) => {
           <ArrowAction />
         </View>
       </Button>
-      <Button width={40} height={40}>
+      <Button width={medium} height={medium}>
         <QrCode />
       </Button>
     </View>

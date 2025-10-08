@@ -3,17 +3,17 @@ import { baseTheme } from 'ui/theme';
 
 export const styles = StyleSheet.create({
   wrapper: {
-    gap: 16,
+    gap: baseTheme.gap.ultraBig,
   },
   info: {
     flexDirection: 'row',
-    gap: 12,
+    gap: baseTheme.gap.big,
     alignItems: 'center',
     justifyContent: 'space-between',
   },
   textContainer: {
     flexDirection: 'row',
-    gap: 6,
+    gap: baseTheme.gap.extraMedium,
   },
   month: {
     color: baseTheme.colors.brands,

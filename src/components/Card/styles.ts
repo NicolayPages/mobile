@@ -4,22 +4,22 @@ import { baseTheme } from 'ui/theme';
 
 export const styles = StyleSheet.create({
   wrapper: {
-    maxWidth: 198,
-    height: 98,
+    maxWidth: baseTheme.size.ultraGiant,
+    height: baseTheme.size.giant,
     borderRadius: baseTheme.border.medium,
     overflow: 'hidden',
   },
   container: {
-    padding: 12,
+    padding: baseTheme.paddings.medium,
   },
   content: {
-    marginTop: 13,
-    gap: 6,
+    marginTop: baseTheme.paddings.mediumPlus,
+    gap: baseTheme.gap.extraMedium,
   },
   info: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 10,
+    gap: baseTheme.gap.extraBig,
     justifyContent: 'space-between',
   },
   infoText: {

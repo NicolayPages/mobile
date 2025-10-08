@@ -13,6 +13,7 @@ import { Expense } from 'components/Expense';
 import { HomeStackParamList } from '../../types';
 import { cardsInfo, infoData, transactionsData } from './data';
 import { styles } from './styles';
+import { baseTheme } from 'ui/theme';
 
 interface Props {
   navigation: StackNavigationProp<HomeStackParamList, 'Main'>;
@@ -36,7 +37,11 @@ export const Main: FC<Props> = () => {
           {cardsInfo.map(({ id, type, num, sum }) => (
             <Card key={id} type={type} num={num} sum={sum} />
           ))}
-          <Button width={40} height={98} style={styles.button}>
+          <Button
+            width={baseTheme.size.medium}
+            height={baseTheme.size.giant}
+            style={styles.button}
+          >
             <Plus />
           </Button>
         </View>

@@ -6,13 +6,13 @@ export const styles = StyleSheet.create({
   wrapper: {
     backgroundColor: baseTheme.bg.primary,
     flexDirection: 'row',
-    gap: 12,
+    gap: baseTheme.gap.big,
     justifyContent: 'space-between',
-    paddingVertical: 8,
-    paddingHorizontal: 16,
+    paddingVertical: baseTheme.paddings.extraSmall,
+    paddingHorizontal: baseTheme.paddings.layout,
   },
   tab: {
     alignItems: 'center',
-    gap: 7,
+    gap: baseTheme.gap.medium,
   },
 });
