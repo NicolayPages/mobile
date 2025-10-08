@@ -6,4 +6,5 @@ export const textVariants = {
   text: 'text',
   link: 'link',
   label: 'label',
+  info: 'info',
 } as const;

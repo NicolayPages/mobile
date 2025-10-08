@@ -5,7 +5,7 @@ import { baseTheme } from 'ui/theme';
 export const styles = StyleSheet.create({
   wrapper: {
     maxWidth: 198,
-    minHeight: 98,
+    height: 98,
     borderRadius: baseTheme.border.medium,
     overflow: 'hidden',
   },

@@ -8,11 +8,12 @@ import { Card } from 'components/Card';
 import { ICard } from 'types/model';
 
 import { Button, StyledText } from 'ui/components';
-import { Delivery, Gift, Support, Travel } from 'ui/icons';
+import { Delivery, Gift, Plus, Support, Travel } from 'ui/icons';
 import { mixins } from 'ui/theme/mixins';
 
 import { HomeStackParamList } from '../../types';
 import { styles } from './styles';
+import { Expense } from 'components/Expense';
 
 interface Props {
   navigation: StackNavigationProp<HomeStackParamList, 'Main'>;
@@ -47,6 +48,17 @@ export const Main: FC<Props> = () => {
         {cardsInfo.map(({ id, type, num, sum }) => (
           <Card key={id} type={type} num={num} sum={sum} />
         ))}
+        <Button width={40} height={98} style={styles.button}>
+          <Plus />
+        </Button>
+      </View>
+      <View style={styles.expenses}>
+        <Expense />
+        <View style={styles.history}>
+          <View style={styles.historyItem}>
+            <StyledText variant="h3">Today</StyledText>
+          </View>
+        </View>
       </View>
     </View>
   );

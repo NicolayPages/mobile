@@ -1,4 +1,5 @@
 import { StyleSheet } from 'react-native';
+import { baseTheme } from 'ui/theme';
 
 export const styles = StyleSheet.create({
   wrapper: {
@@ -19,5 +20,18 @@ export const styles = StyleSheet.create({
     flexDirection: 'row',
     gap: 8,
     alignItems: 'center',
+  },
+  button: {
+    backgroundColor: baseTheme.bg.container,
+    borderRadius: baseTheme.border.medium,
+  },
+  expenses: {
+    gap: 32,
+  },
+  history: {
+    gap: 24,
+  },
+  historyItem: {
+    gap: 10,
   },
 });

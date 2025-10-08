@@ -23,7 +23,10 @@ export const baseTheme = {
     solid: '#ffffff',
     secondary: '#AEAEAE',
     gray: '#B3B3B3',
+    orange: '#CC3F02',
     brands: '#FE5900',
+    sun: '#FF9332',
+    cream: '#FFD8A5',
   },
   paddings: {
     layout: 16,
