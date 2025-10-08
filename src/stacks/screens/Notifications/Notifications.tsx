@@ -1,4 +1,4 @@
-import React, { FC, useState } from 'react';
+import React, { FC, useMemo, useState } from 'react';
 import { ScrollView, View } from 'react-native';
 
 import { StackNavigationProp } from '@react-navigation/stack';
@@ -28,6 +28,19 @@ export const Notifications: FC<Props> = () => {
 
   const isAll = tabId === notificationTypes.all;
 
+  const filteredGroups = useMemo(() => {
+    return notificationsData
+      .map(group => ({
+        ...group,
+        notifications: group.notifications.filter(
+          item => isAll || item.type === tabId,
+        ),
+      }))
+      .filter(group => !!group.notifications.length);
+  }, [isAll, tabId]);
+
+  const hasNotifications = !!filteredGroups.length;
+
   return (
     <>
       <Header title="Notifications" />
@@ -38,22 +51,21 @@ export const Notifications: FC<Props> = () => {
               <Tabs data={tabsData} activeTabId={tabId} onPress={onSelectTab} />
             </View>
             <View style={styles.notifications}>
-              {notificationsData
-                .filter(({ notifications }) =>
-                  isAll ? true : notifications.some(el => el.type === tabId),
-                )
-                .map(({ date, notifications }) => (
-                  <View key={date} style={styles.notificationContainer}>
-                    <StyledText variant="h4">{date}</StyledText>
-                    <View style={styles.notificationsList}>
-                      {notifications
-                        .filter(item => (isAll ? true : item.type === tabId))
-                        .map(item => (
-                          <Notification key={item.id} data={item} />
-                        ))}
-                    </View>
+              {!hasNotifications && (
+                <View style={styles.noData}>
+                  <StyledText variant="h2">No Notification</StyledText>
+                </View>
+              )}
+              {(filteredGroups || []).map(({ date, notifications }) => (
+                <View key={date} style={styles.notificationContainer}>
+                  <StyledText variant="h4">{date}</StyledText>
+                  <View style={styles.notificationsList}>
+                    {notifications.map(item => (
+                      <Notification key={item.id} data={item} />
+                    ))}
                   </View>
-                ))}
+                </View>
+              ))}
             </View>
           </View>
         </ScrollView>

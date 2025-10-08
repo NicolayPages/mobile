@@ -24,4 +24,10 @@ export const styles = StyleSheet.create({
   notificationsList: {
     gap: baseTheme.gap.giant,
   },
+  noData: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    paddingTop: baseTheme.paddings.big,
+  },
 });
