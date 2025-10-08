@@ -1,5 +1,5 @@
 export { Button } from './Button';
-export { StyledText } from './StyledText';
 export { ProgressBar } from './ProgressBar';
-export { Transaction } from './Transaction';
+export { StyledText } from './StyledText';
 export { Tabs } from './Tabs';
+export { Transaction } from './Transaction';

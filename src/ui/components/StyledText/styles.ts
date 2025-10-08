@@ -39,7 +39,7 @@ export const styles = StyleSheet.create({
     fontSize: baseTheme.fontSizes.extraSmall,
     fontFamily: baseTheme.fonts.regular,
   },
-   info: {
+  info: {
     fontFamily: baseTheme.fonts.regular,
     fontSize: baseTheme.fontSizes.big,
     color: baseTheme.colors.secondary,

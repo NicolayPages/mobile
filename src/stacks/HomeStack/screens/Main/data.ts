@@ -1,7 +1,6 @@
 import { ICard } from 'types/model';
 
 import { Delivery, Gift, Support, Travel } from 'ui/icons';
-
 import { images } from 'ui/images';
 import { baseTheme } from 'ui/theme';
 

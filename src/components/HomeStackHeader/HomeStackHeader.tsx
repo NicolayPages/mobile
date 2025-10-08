@@ -7,9 +7,9 @@ import { useTypedNavigation } from 'hooks/useTypedNavigation';
 
 import { Button, StyledText } from 'ui/components';
 import { ArrowAction, Man, QrCode } from 'ui/icons';
+import { baseTheme } from 'ui/theme';
 
 import { styles } from './styles';
-import { baseTheme } from 'ui/theme';
 
 interface Props {}
 const { medium } = baseTheme.size;

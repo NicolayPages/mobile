@@ -1,8 +1,11 @@
 import React, { FC } from 'react';
 import { View } from 'react-native';
+
 import { IProgressBarSegment } from 'types/model';
-import { styles } from './styles';
+
 import { baseTheme } from 'ui/theme';
+
+import { styles } from './styles';
 
 interface Props {
   segments?: IProgressBarSegment[];

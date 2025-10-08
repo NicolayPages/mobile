@@ -1,9 +1,12 @@
 import { FC } from 'react';
 import { View } from 'react-native';
-import { styles } from './styles';
+
 import { ProgressBar, StyledText } from 'ui/components';
-import { formatNumber } from 'utils/formatNumber';
 import { baseTheme } from 'ui/theme';
+
+import { formatNumber } from 'utils/formatNumber';
+
+import { styles } from './styles';
 
 interface Props {}
 

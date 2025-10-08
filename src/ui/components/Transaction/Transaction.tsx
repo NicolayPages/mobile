@@ -1,7 +1,10 @@
 import React, { FC } from 'react';
 import { Image, View } from 'react-native';
+
 import { ITransaction } from 'types/model';
+
 import { formatNumber } from 'utils/formatNumber';
+
 import { StyledText } from '../StyledText';
 import { styles } from './styles';
 

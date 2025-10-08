@@ -4,16 +4,16 @@ import { ScrollView, View } from 'react-native';
 import { StackNavigationProp } from '@react-navigation/stack';
 
 import { Card } from 'components/Card';
+import { Expense } from 'components/Expense';
 
 import { Button, StyledText, Transaction } from 'ui/components';
 import { Plus } from 'ui/icons';
+import { baseTheme } from 'ui/theme';
 import { mixins } from 'ui/theme/mixins';
 
-import { Expense } from 'components/Expense';
 import { HomeStackParamList } from '../../types';
 import { cardsInfo, infoData, transactionsData } from './data';
 import { styles } from './styles';
-import { baseTheme } from 'ui/theme';
 
 interface Props {
   navigation: StackNavigationProp<HomeStackParamList, 'Main'>;

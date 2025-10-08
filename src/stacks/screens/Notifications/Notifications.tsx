@@ -37,7 +37,7 @@ export const Notifications: FC<Props> = () => {
         <View style={styles.tabs}>
           <Tabs data={tabsData} activeTabId={tabId} onPress={onSelectTab} />
         </View>
-        <View style={styles.notifications}></View>
+        <View style={styles.notifications} />
       </View>
     </>
   );

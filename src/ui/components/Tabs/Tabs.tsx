@@ -1,11 +1,13 @@
 import React, { FC } from 'react';
-
 import { View } from 'react-native';
-import { styles } from './styles';
-import { StyledText } from '../StyledText';
-import { Button } from '../Button';
-import { baseTheme } from 'ui/theme';
+
 import { ITab } from 'types/model';
+
+import { baseTheme } from 'ui/theme';
+
+import { Button } from '../Button';
+import { StyledText } from '../StyledText';
+import { styles } from './styles';
 
 interface Props {
   data: ITab[];
