@@ -1,6 +1,8 @@
 import React, { FC, ReactNode } from 'react';
 import { StyleProp, Text, TextStyle } from 'react-native';
+
 import { textVariants } from 'constants/textVariants';
+
 import { styles } from './styles';
 
 interface Props {

@@ -1,12 +1,17 @@
 import { FC } from 'react';
 import { ImageBackground, View } from 'react-native';
-import { styles } from './styles';
-import { images } from 'ui/images';
-import { Ovals } from 'ui/icons';
-import { StyledText } from 'ui/components';
-import { formatNumber } from 'utils/formatNumber';
+
 import { cardType } from 'constants/cardType';
+
 import { ICard } from 'types/model';
+
+import { StyledText } from 'ui/components';
+import { Ovals } from 'ui/icons';
+import { images } from 'ui/images';
+
+import { formatNumber } from 'utils/formatNumber';
+
+import { styles } from './styles';
 
 interface Props extends Partial<Omit<ICard, 'id'>> {}
 

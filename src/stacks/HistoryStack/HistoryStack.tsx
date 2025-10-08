@@ -1,8 +1,9 @@
 import React from 'react';
 
 import { createStackNavigator } from '@react-navigation/stack';
-import { HistoryStackParamList } from './types';
+
 import { Main } from './screens/Main';
+import { HistoryStackParamList } from './types';
 
 const Stack = createStackNavigator<HistoryStackParamList>();
 

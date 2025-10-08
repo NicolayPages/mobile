@@ -1,14 +1,18 @@
-import { StackNavigationProp } from '@react-navigation/stack';
 import React, { FC } from 'react';
-import { Pressable, Text, View } from 'react-native';
-import { HomeStackParamList } from '../../types';
-import { styles } from './styles';
-import { mixins } from 'ui/theme/mixins';
+import { Pressable, View } from 'react-native';
+
+import { StackNavigationProp } from '@react-navigation/stack';
+
+import { Card } from 'components/Card';
+
+import { ICard } from 'types/model';
+
 import { StyledText } from 'ui/components';
 import { Delivery, Gift, Support, Travel } from 'ui/icons';
-import { Card } from 'components/Card';
-import { cardType } from 'constants/cardType';
-import { ICard } from 'types/model';
+import { mixins } from 'ui/theme/mixins';
+
+import { HomeStackParamList } from '../../types';
+import { styles } from './styles';
 
 interface Props {
   navigation: StackNavigationProp<HomeStackParamList, 'Main'>;

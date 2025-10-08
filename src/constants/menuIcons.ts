@@ -1,7 +1,9 @@
-import { SvgProps } from 'react-native-svg';
-import { RouteName } from 'types/navigation';
-import { Home, Payment, Clock, Chart, Chat } from 'ui/icons';
 import { FC } from 'react';
+import { SvgProps } from 'react-native-svg';
+
+import { RouteName } from 'types/navigation';
+
+import { Chart, Chat, Clock, Home, Payment } from 'ui/icons';
 
 export const menuIcons: Record<RouteName, FC<SvgProps>> = {
   Home: Home,

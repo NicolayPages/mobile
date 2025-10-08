@@ -1,4 +1,5 @@
 import { StyleSheet } from 'react-native';
+
 import { baseTheme } from './theme';
 
 export const mixins = StyleSheet.create({

@@ -1,9 +1,11 @@
 import { FC } from 'react';
-import { Pressable, View } from 'react-native';
-import { routes } from 'constants/routes';
+import { View } from 'react-native';
+
 import { useTypedNavigation } from 'hooks/useTypedNavigation';
+
 import { Button, StyledText } from 'ui/components';
-import { Arrow, ArrowAction, Man, Message, QrCode } from 'ui/icons';
+import { Arrow, Message } from 'ui/icons';
+
 import { styles } from './styles';
 
 interface Props {

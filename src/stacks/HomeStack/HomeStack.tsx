@@ -1,7 +1,9 @@
 import React from 'react';
 
 import { createStackNavigator } from '@react-navigation/stack';
+
 import { HomeStackHeader } from 'components/HomeStackHeader';
+
 import { Main } from './screens/Main';
 import { HomeStackParamList } from './types';
 

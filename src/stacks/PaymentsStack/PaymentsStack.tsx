@@ -1,8 +1,9 @@
 import React from 'react';
 
 import { createStackNavigator } from '@react-navigation/stack';
-import { PaymentsStackParamList } from './types';
+
 import { Main } from './screens/Main';
+import { PaymentsStackParamList } from './types';
 
 const Stack = createStackNavigator<PaymentsStackParamList>();
 

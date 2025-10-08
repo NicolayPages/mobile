@@ -1,11 +1,16 @@
-import { StackNavigationProp } from '@react-navigation/stack';
 import React, { FC } from 'react';
 import { View } from 'react-native';
+
+import { StackNavigationProp } from '@react-navigation/stack';
+
+import { Header } from 'components/Header';
+
 import { RootTabParamList } from 'types/navigation';
+
 import { StyledText } from 'ui/components';
 import { mixins } from 'ui/theme/mixins';
+
 import { styles } from './styles';
-import { Header } from 'components/Header';
 
 interface Props {
   navigation: StackNavigationProp<RootTabParamList, 'Notifications'>;

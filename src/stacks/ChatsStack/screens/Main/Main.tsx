@@ -1,10 +1,12 @@
-import { StackNavigationProp } from '@react-navigation/stack';
 import React, { FC } from 'react';
 import { View } from 'react-native';
-import { ChatsStackParamList } from '../../types';
+
+import { StackNavigationProp } from '@react-navigation/stack';
 
 import { StyledText } from 'ui/components';
 import { mixins } from 'ui/theme/mixins';
+
+import { ChatsStackParamList } from '../../types';
 
 interface Props {
   navigation: StackNavigationProp<ChatsStackParamList, 'Main'>;
