@@ -34,4 +34,7 @@ export const styles = StyleSheet.create({
   historyItem: {
     gap: 10,
   },
+  list: {
+    gap: 4,
+  },
 });
