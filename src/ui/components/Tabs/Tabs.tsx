@@ -11,8 +11,8 @@ import { styles } from './styles';
 
 interface Props {
   data: ITab[];
-  activeTabId: number;
-  onPress: (id: number) => void;
+  activeTabId: string;
+  onPress: (id: string) => void;
 }
 
 const activeColor = baseTheme.colors.brands;

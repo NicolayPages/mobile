@@ -1,4 +1,4 @@
 export interface ITab {
-  id: number;
+  id: string;
   name: string;
 }

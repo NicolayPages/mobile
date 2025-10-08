@@ -1,6 +1,7 @@
 import { FC } from 'react';
 import { ImageSourcePropType } from 'react-native';
 import { SvgProps } from 'react-native-svg';
+import { TNotificationType } from './TNotificationType';
 
 export interface INotification {
   id: number;
@@ -13,4 +14,5 @@ export interface INotification {
   image?: ImageSourcePropType;
   icon?: FC<SvgProps>;
   description?: string;
+  type: TNotificationType;
 }
